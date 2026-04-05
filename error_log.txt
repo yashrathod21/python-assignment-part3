@@ -1,0 +1,5 @@
+[2026-04-05 15:02:22] ERROR in fetch_products: ConnectionError — No connection could be made — check your internet.
+[2026-04-05 15:02:22] ERROR in fetch_laptops: ConnectionError — No connection could be made.
+[2026-04-05 15:02:22] ERROR in add_product: ConnectionError — No connection could be made.
+[2026-04-05 15:02:22] ERROR in fetch_products: ConnectionError — No connection could be made to unreachable host.
+[2026-04-05 15:02:22] ERROR in lookup_product: ConnectionError — No connection could be made.
